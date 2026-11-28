@@ -31,7 +31,7 @@
     "node": "^22.18"
   },
   "dependencies": {
-    "@companion-module/base": "~2.1.0",
+    "@companion-module/base": "~2.2.2",
     "companion-module-utils": "^0.2.0"
   },
   "devDependencies": {
